@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #FF4111;
+    --secondary-color: #2C3E50;
+    --accent-color: #3498DB;
+    --text-color: #2C3E50;
+    --light-gray: #F8F9FA;
+    --border-color: #E9ECEF;
+    --white-color: #FFFFFF;
+    --hover-btn: rgba(255, 255, 255, 0.1);
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-gray);
+    line-height: 1.6; /* altura da linha */
+}
+ 
+header{
+    background-color: var(--white-color);
+    position: sticky; /* fixar o cabeçalho no topo */
+    padding: 1rem 2rem;
+    display: flex; /* Coloca os itens em linha */
+    align-items: center;
+    justify-content: space-around; /* Espaço entre os itens */
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Espaço entre o ícone e o texto */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+}
+
+.logo i {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+.logo h1{
+    font-size: 2rem;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.search-container {
+    width: 100%;
+    max-width: 500px; /* Limita a largura máxima */
+    margin: 0 2rem;
+    display: flex;
+    align-items: center;
+    background-color: var(--light-gray);
+    border-radius: 1.5rem;
+    padding: 0.5rem 1rem;
+}
+
+.search-container input {
+    width: 100%;
+    border: none;
+    background: none;
+    outline: none;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.search-container i{
+    color: var(--primary-color);
+}
+
+.categories-container{
+    background-color: var(--secondary-color); 
+    display: flex;
+    justify-content: center;
+}
+
+.categories-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    gap: 1rem; /* Espaço entre os itens */
+    width: 100%;
+    max-width: 1200px;
+}
+
+.category-btn{
+    display: flex;
+    align-items: center;
+    border: none;
+    color: var(--white-color);
+    border-radius: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    background: none;
+    gap: 0.5rem; /* Espaço entre o ícone e o texto */
+
+}
+
+.category-btn:hover{
+    background-color: var(--hover-btn);
+}
+
+.category-btn i{
+    font-size: 1.2rem;
+}
+
+.category-btn.active{
+    background-color: var(--primary-color);
+} 
+
+.hero-section{
+    background: #FF4111;
+    background: linear-gradient(217deg,rgba(255, 65, 17, 1) 1%, rgba(57, 104, 168, 1) 64%, rgba(233, 236, 239, 1) 100%);
+    color: var(--white-color);
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.hero-section h2{
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section p{
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+footer{
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2rem ;   
+}
+
+.products{
+    width: 100% ;
+    max-width: 1200px;
+    padding: 2rem;
+    margin: 0 auto; /* Centraliza o conteúdo */
+    
+}
+
+.products-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Responsivo */
+    gap: 2rem; /* Espaço entre os cards */
+}
+
+.product-card{
+    background-color: var(--white-color);
+    border: 1rem;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.5s; /* Transição */
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    border-radius: 0.5rem;
+}
+
+.product-card:hover{
+    transform: translateY(-1.5rem);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.product-img{
+    width: 100%;
+    height: 250px; /* Altura fixa para as imagens */
+    object-fit: cover; /* Cobre o espaço sem distorcer a imagem */
+}
+
+.product-info{
+    padding: 1.5rem;
+
+}
+
+.product-name{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+
+}
+
+.product-description{
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+
+}
+
+.product-price{
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-weight: bold;
+
+}
+
+.product-button{
+    width: 100%;
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    border: none;
+    padding: 0.7rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.3rem;
+    cursor: pointer; 
+    transition: 0.3s;
+}   
+
+
+.product-button:hover{
+    background-color: #3aa9f3;
+}
